@@ -45,7 +45,7 @@ We will create a card-album game frame.
 - Add an album to the user’s “playing” list 
 - [Redirection to play - Feature 4] 
  
-### 6. Play to win cards from an album 
+### 6. Play to earn cards from an album 
  
 - Show album details 
     - Current owned cards 
